@@ -26,9 +26,12 @@ So a couple of examples to help from my 'Option' fields for 2 games:
 "CMD it will run" looks like (Pasting this into a CMD prompt on my laptop will start the game):
 "E:\Program Files (x86)\Fuse\fuse.exe"  "E:\Dos\DosGames\Emu\Speccy\Games\JETPAC.Z80"  -g 3x
 
+Remember to use the 'Notes' field to keep useful information. E.g. The Keys the game uses or tips. Also you need to press the 'Update' button when you have changed the 'Options' fields otherwise it will not remember you change.
+
 ## Things to Note 
 * The 'CMD It Will run' is useful for trouble shooting, but you need to understand how each emulator works.
 * You need to manually add each game, so if you have hundreds this is not very practical. However the application saves the emulator and games data in readable json file format (and editable if needed) in your profile under C:\Users\YOURPROFILE\AppData\Local\RetroRoaming. So it is possible to add them here if you are careful.
 * When adding or amending if you are prompted for a file or folder and you do not want to change this, just cancel that screen. It will remain unchanged.
 * To add file locations to the option field you can browse via 'File>Add File Location to options'(This is not part of the 'edit game' process)
 * All aspects should be editable in RetroRoaming, i.e. you can rename and delete things
+* Some emulators will not let you run a game from the command prompt directly. If that is the case you can use the 'Notes' field for each game to keep the details of how you start the game once the emulator is open (This can help, particularly if you need to remember key mappings) 
